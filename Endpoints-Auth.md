@@ -3,10 +3,10 @@ Ubicación en la repo de la documentación en Insomnia:
 
 ## Auth
 ```
-POST: /api/auth/:user/login/ ✔️💯
+POST: /api/auth/ ✔️💯
 GET: /api/auth/users/ ✔️💯
-GET: /api/auth/:user/ ✔️💯
-PUT: /api/auth/:user/ ✔️💯
-GET: /api/auth/:user/validate/ ✔️💯
-DELETE: /api/auth/:user/ ✔️💯
+GET: /api/auth/:email/ ✔️💯
+PUT: /api/auth/:email/ ✔️💯
+GET: /api/auth/:email/validate/ ✔️💯
+DELETE: /api/auth/:email/ ✔️💯
 ```
