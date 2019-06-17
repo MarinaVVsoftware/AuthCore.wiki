@@ -4,6 +4,7 @@ Ubicación en la repo de la documentación en Insomnia:
 ## Auth
 ```
 POST: /api/auth/ ✔️💯
+POST: /api/auth/login/ ✔️💯
 GET: /api/auth/users/ ✔️💯
 GET: /api/auth/:email/ ✔️💯
 PUT: /api/auth/:email/ ✔️💯
